@@ -85,3 +85,5 @@ def read_data(filename):
     file = open(filename, "r")
     data = file.read()
     return data
+
+# Testing PR analysis with known vulnerabilities
